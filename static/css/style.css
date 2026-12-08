@@ -1,176 +1,255 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+
+@font-face {
+  font-family: "facebook";
+  src: url("../fonts/KlavikaMedium.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
 
 :root {
-    color-scheme: light;
-    font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
-    color: #17211d;
-    background: #f2f5ef;
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
+  color-scheme: light;
+  font-family: "facebook";
+  color: #0B1632;
+  background: #f2eff5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    margin: 0;
-    background:
-        radial-gradient(ellipse at 50% 42%, rgba(213, 229, 211, 0.78), transparent 48%),
-        #f2f5ef;
-    color: #17211d;
-    font-family: inherit;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(
+      ellipse at 50% 42%,
+      rgba(182, 215, 250, 0.78),
+      transparent 90%
+    ),
+    #f2f5ef;
+  color: #ffffff;
+  font-family: "facebook";
 }
 
 header {
-    min-height: 76px;
-    padding: 12px clamp(20px, 6vw, 88px);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    border-bottom: 1px solid #d9e0d8;
-    background: rgba(250, 251, 247, 0.82);
+  min-height: 76px;
+  padding: 12px clamp(20px, 6vw, 88px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #d9e0d8;
+  background: #2c5ea8;
 }
 
 .logoContainer {
-    display: flex;
-    align-items: center;
-    padding: 0;
-    border: 0;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
 }
 
 .logo_image {
-    display: block;
-    width: auto;
-    height: 34px;
+  display: block;
+  width: auto;
+  height: 34px;
 }
 
 nav ul {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 28px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 nav a,
 a {
-    color: #42534a;
-    text-decoration: none;
-    transition: color 150ms ease;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 150ms ease;
 }
 
 nav a {
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 nav a:hover,
 a:hover {
-    color: #28734e;
+  color: #28734e;
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1400px;
+    margin: 80px auto;
+    gap: 60px;
+}
+
+/* LEFT COLUMN */
+
+.world-section {
+    flex: 1;
+    max-width: 650px;
+}
+
+.world-section h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.map-img {
+    width: 100%;
+    height: auto;
+}
+
+/* RIGHT COLUMN */
+
+.signup-layout {
+    flex: 1;
+    max-width: 550px;
+}
+
+.signup-layout h2 {
+    font-size: 26px;
+}
+
+.signup-layout p {
+    font-size: 18px;
+}
+
+/* FORM */
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    width: 100px;
+}
+
+.form-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #bdc7d8;
+    border-radius: 4px;
 }
 
 main {
-    min-height: calc(100vh - 77px);
-    display: grid;
-    place-items: center;
-    padding: 64px 20px;
+  min-height: calc(100vh - 77px);
+  display: grid;
+  place-items: center;
+  padding: 64px 20px;
+  color: #101f43;
 }
 
 main > * {
-    width: min(100%, 440px);
+  width: min(100%, 440px);
 }
 
 main > p {
-    margin: 0 auto 14px;
-    color: #56705e;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    line-height: 1.7;
-    text-align: center;
-    text-transform: uppercase;
+  margin: 0 auto 14px;
+  font-family: "facebook";
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.7;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 main > form {
-    width: min(100%, 440px);
-    margin: 0 auto;
-    padding: clamp(28px, 6vw, 48px);
-    border: 1px solid #dce5dc;
-    border-radius: 10px;
-    background: #fbfcf9;
-    box-shadow: 0 24px 70px rgba(28, 52, 37, 0.10), 0 3px 10px rgba(28, 52, 37, 0.04);
+  width: min(100%, 440px);
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 48px);
+  border: 1px solid #72b9ef;
+  border-radius: 10px;
+  background: #fbfcf9;
+  box-shadow:
+    0 24px 70px rgba(28, 52, 37, 0.1),
+    0 3px 10px rgba(28, 52, 37, 0.04);
 }
 
 form p {
-    margin: 0 0 9px;
-    color: #26372d;
-    font-size: 0.78rem;
-    font-weight: 600;
+  margin: 0 0 9px;
+  color: #26372d;
+  font-size: 0.78rem;
+  font-weight: 600;
 }
 
 form p:has(+ p input) {
-    margin-bottom: 9px;
+  margin-bottom: 9px;
 }
 
 form p:has(input) {
-    margin-bottom: 24px;
+  margin-bottom: 24px;
 }
 
 input[type="text"],
 input[type="password"] {
-    width: 100%;
-    min-height: 48px;
-    padding: 0 14px;
-    border: 1px solid #cbd7cc;
-    border-radius: 5px;
-    outline: none;
-    background: #fff;
-    color: #17211d;
-    font: inherit;
-    font-size: 0.9rem;
-    transition: border-color 150ms ease, box-shadow 150ms ease;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #cbd7cc;
+  border-radius: 5px;
+  outline: none;
+  background: #fff;
+  color: #17211d;
+  font: inherit;
+  font-size: 0.9rem;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
 }
 
 input[type="text"]:focus,
 input[type="password"]:focus {
-    border-color: #32805a;
-    box-shadow: 0 0 0 3px rgba(50, 128, 90, 0.14);
+  border-color: #32805a;
+  box-shadow: 0 0 0 3px rgba(50, 128, 90, 0.14);
 }
 
 input[type="submit"] {
-    width: 100%;
-    min-height: 48px;
-    margin-top: 4px;
-    border: 0;
-    border-radius: 5px;
-    background: #246b49;
-    color: #fff;
-    cursor: pointer;
-    font: inherit;
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    transition: background 150ms ease, transform 150ms ease;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 5px;
+  background: #246b49;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  transition:
+    background 150ms ease,
+    transform 150ms ease;
 }
 
 input[type="submit"]:hover {
-    transform: translateY(-1px);
-    background: #1b583b;
+  transform: translateY(-1px);
+  background: #1b583b;
 }
 
 input[type="submit"]:focus-visible {
-    outline: 3px solid rgba(50, 128, 90, 0.28);
-    outline-offset: 3px;
+  outline: 3px solid rgba(50, 128, 90, 0.28);
+  outline-offset: 3px;
 }
 
 footer {
-    display: none;
+  display: none;
 }
-
-

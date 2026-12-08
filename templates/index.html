@@ -1,4 +1,44 @@
 {% extends "base.html" %}
-{% block content%}
-<p> Welcome to Face de Book</p>
+{% block content %}
+
+<div class="main-content">
+
+    <!-- LEFT COLUMN -->
+    <div class="world-section">
+
+        <h2>Join Face de Book aujourd'hui big.</h2>
+
+        <div class="world-map">
+            <img class="map-img"
+            src="{{ url_for('static', filename='images/fbworld.png') }}">
+        </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="signup-layout">
+
+        <h2>Want talk with you're friends?</h2>
+        <p>Bah vazy, sign up already.</p>
+
+        <form action="/login" method="POST">
+
+            <div class="form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-row">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password">
+            </div>
+
+            <button type="submit">Sign Up Now</button>
+
+        </form>
+
+    </div>
+
+</div>
+
 {% endblock %}
