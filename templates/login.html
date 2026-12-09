@@ -2,14 +2,20 @@
 {% block title %}Login page{% endblock %}
 {% block content %}
 
-<p>please input your information</p>
+<p class="info">please input your infrmation</p>
+<div class="world-map">
+    <img
+      class="map-img"
+      src="{{ url_for('static', filename='images/fbworld.png') }}"
+    />
+  </div>
 <form action="#" method="post">
     <p>Email:</p>
     <p><input type="text" name="name"></p>
 
     <p>password</p>
     <p><input type="password" name="p_word" id="pwd"></p>
-    <input type="submit" value="Login" name="submit">
+    <input class="login-btn" type="submit" value="Login" name="submit">
 
 </form>
 {% endblock %}

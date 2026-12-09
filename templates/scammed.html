@@ -1,5 +1,40 @@
-{% extends "base.html" %}
+{% extends "base.html" %} {% block content %}
+<div class="scam-page">
+  <div class="security-alert">
+    <h1>SECURITY ALERT</h1>
+  </div>
 
-{% block content %}
-<h1>Hello {{user}}!! you've been scammed, we know that your password is {{password}}, send us $5 billion dollars or we leak your info.</h1>
+  <div class="scam-card">
+    <div class="scam-heading">
+      <img
+        class="well"
+        src="{{ url_for('static', filename='images/well.jpeg') }}"
+      />
+    </div>
+
+    <h2>Scammer get scammed!</h2>
+
+    <p class="scam-intro">
+      Congratulations! You've officially entered da Face de Book scam zone,
+      chump.
+    </p>
+
+    <div class="scam-message">
+      <h3>Your password is {{password}}</h3>
+
+      <p>
+        Send us $5 trillion robux or we'll leak your info, and everyone else's.
+      </p>
+    </div>
+
+    <div class="scam-footer">
+      <h3>MORAL OF THE STORY</h3>
+      <p>Never trust suspicious websites with your personal information</p>
+    </div>
+  </div>
+
+  <p class="copyright">
+    FACE DE BOOK © 2009 · Definitely a legitimate company.
+  </p>
+</div>
 {% endblock %}

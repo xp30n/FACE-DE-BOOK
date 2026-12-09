@@ -15,11 +15,21 @@ def login():
         return redirect(url_for("scammed"))
     else:
         return render_template("login.html")
+    
+
+@app.route("/signup", methods=["POST", "GET"])
+def signup():
+    if request.method == "POST":
+        name = request.form["fullname"]
+        email = request.form["email"]
+        pwsd = request.form["password"]
+        # signup info here
+    else:
+        return render_template("signup.html")
 
 
 @app.route ("/")
 def index():
-    
     return render_template("index.html")
 
 @app.route ("/scammed")
@@ -38,6 +48,4 @@ def scammed():
         password = session["password"] )
 
   
-
-
 app.run(debug = True)
