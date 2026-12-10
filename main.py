@@ -8,8 +8,6 @@ load_dotenv()
 
 app = Flask(__name__)
 
-SECRET_KEY = "hola"
-
 app.secret_key = os.getenv("SECRET_KEY")
 
 app.config["MONGO_URI"] = os.getenv("MONGODB_URI")
@@ -21,11 +19,20 @@ mongo = PyMongo(app)
 def login():
     if request.method == "POST":
         user = request.form["name"]
-        pwd = request.form ["p_word"]
-        # make dictionary key (user) and put it beside session and give it a value (value being my request.form which is user)
-        session["user"] = user
-        session["password"] = pwd
-        return redirect(url_for("scammed"))
+        pswd = request.form ["p_word"]
+        
+        existing_user = mongo.db.signups.find_one({
+            "email": user,
+            "password": pswd
+        })
+        
+        if existing_user:
+            session["user"] = existing_user["fullname"]
+            
+            return redirect(url_for("scammed"))
+        
+        else:
+            return redirect(url_for("index"))
     else:
         return render_template("login.html")
     
@@ -67,14 +74,5 @@ def scammed():
     else:
         return render_template("scammed.html",user = session["user"],
         password = session["password"] )
-        
-@app.route("/test-db")
-def test_db():
-    try:
-        mongo.db.command("ping")
-        return "MongoDB Connection successful"
-    except Exception as e:
-        return f"MongoDB Connection failed: {e}"
-
-  
+    
 app.run(debug = True)
