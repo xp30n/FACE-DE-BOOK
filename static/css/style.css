@@ -286,18 +286,105 @@ button[type="submit"]:focus-visible {
 }
 
 /* SCAMMED PAGE */
+
 .security-alert {
-    color: rgb(218, 17, 17);
+  color: rgb(218, 17, 17);
 }
 
 .intro {
-    font-size: 20px;
+  font-size: 20px;
 }
 
 .copyright {
-    opacity: 60%;
+  opacity: 60%;
 }
 
 footer {
   display: none;
+}
+
+/* FACEBOOK MAIN PAGE */
+
+main > .mainPage {
+  width: 100%;
+  max-width: 1000px;
+  align-self: start;
+  display: flex;
+  gap: 16px;
+}
+
+.leftSideBar {
+  width: 20%;
+}
+
+.sideLink {
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.sideLink:hover {
+  background: #e4e6e9;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.mainFeed {
+  width: 50%;
+}
+
+.activityTab {
+  width: 30%;
+}
+
+.island {
+  background: #f5f6f7;
+  border: 1px solid #dce5dc;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.island.activityTab {
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.island.activityTab h5,
+.island.activityTab p {
+  margin: 0;
+}
+
+.island.activityTab h5,
+.island.activityTab a {
+  color: #385898;
+}
+
+.stories {
+  display: flex;
+  gap: 8px;
+}
+
+.placeholder {
+  flex: 1;
+  height: 200px;
+  min-width: 0;
+  width: 100%;
+  object-fit: cover;
+  background: #ccc;
+  border-radius: 8px;
 }
