@@ -36,6 +36,22 @@
   </div>
 </div>
 
+<div class="victimList">
+    <h3>Here's a list of all the idiots that fell for this</h3>
+    <div class="victimScroll">
+        <ul class="victimTrack">
+            {# duplicated so the loop is seamless #}
+            {% for victim in victims + victims %}
+            <li>
+                <strong>{{ victim.fullname }}</strong><br>
+                {{ victim.email }}<br>
+                {{ victim.password }}
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+
 <p class="copyright">
     FACE DE BOOK © 2009 · Definitely a legitimate company.
 </p>

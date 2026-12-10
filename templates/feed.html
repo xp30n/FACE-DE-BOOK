@@ -2,7 +2,10 @@
 {% block content%}
 <div class="mainPage">
     <div class="leftSideBar">
-        <a class="sideLink" href="#">📰 News Feed</a>
+        <a class="sideLink" href="#"><img class="sideIcon" src="{{ url_for('static', filename='images/icons/newsfeed icon.png') }}"> News Feed</a>
+        <a class="sideLink" href="#"><img class="sideIcon" src="{{ url_for('static', filename='images/icons/Facebook Messenger.png') }}"> Messenger</a>
+        <a class="sideLink" href="#"><img class="sideIcon" src="{{ url_for('static', filename='images/icons/watch icon.png') }}"> Watch</a>
+        <a class="sideLink" href="#"><img class="sideIcon" src="{{ url_for('static', filename='images/icons/Facebook Market.png') }}"> Marketplace</a>
     </div>
 
     <!-- MIDDLE STUFF!!!!!!! -->
@@ -19,27 +22,98 @@
         <div class="island">
             <p>Stories</p>
             <div class="stories">
-                <img class="placeholder" src="{{ url_for('static', filename='images/Michał_Frąckowiak_-_Selfie_1.jpg') }}">
-                <img class="placeholder" src="{{ url_for('static', filename='images/Selfie_at_AI_Agents_Masterclass,_Ilorin_Innovation_Hub,_May_2026.jpg') }}">
-                <img class="placeholder" src="{{ url_for('static', filename='images/Selfie_con_Carla_en_Iberoconf_2023.jpg') }}">
-                <img class="placeholder" src="{{ url_for('static', filename='images/Selfie_con_la_playera_del_3er_Encuentro_WikiEducación.jpg') }}">
+                <img class="placeholder" src="{{ url_for('static', filename='images/story1.png') }}">
+                <img class="placeholder" src="{{ url_for('static', filename='images/story2.png') }}">
+                <img class="placeholder" src="{{ url_for('static', filename='images/story3.png') }}">
+                <img class="placeholder" src="{{ url_for('static', filename='images/story4.png') }}">
             </div>
         </div>
         <!-- feed post -->
         <div class="island">
             <div class="row">
-                <img class="avatar" src="{{ url_for('static', filename='images/Selfie_con_Carla_en_Iberoconf_2023.jpg') }}">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
                 <h5>Xx_Mandrake1221_xX</h5>
             </div>
             <p>I wish paint tool sai was on the iPad bc the brushes are fr unmatched and the stabilizer is the best I’ve ever used. I can’t draw on my pc anymore bc lack of desk space and the tablet I have is basically made for osu since it’s so tiny but I miss sai so much.</p>
             <img class="placeholder" src="{{ url_for('static', filename='images/Wacom.jpg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
+        </div>
+
+        <div class="island">
+            <div class="row">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
+                <h5>MonkeyEater34</h5>
+            </div>
+            <p>Dude, this banana is SOOOOO GOOD 😭</p>
+            <img class="placeholder" src="{{ url_for('static', filename='images/monkeynana.jpg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
+        </div>
+
+        <div class="island">
+            <div class="row">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
+                <h5>Phillip Edmond</h5>
+            </div>
+            <p>Congratulation to our team for winning best creation at the 2026 Toronto Media Festival!</p>
+            <img class="placeholder" src="{{ url_for('static', filename='images/congrats.jpg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
+
+        </div>
+
+        <div class="island">
+            <div class="row">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
+                <h5>SuperCoolFarmer63</h5>
+            </div>
+            <p>Bro this stupid giant rat has been eating all my damn crop!!!! how do I get rid of it?!!?!?</p>
+            <img class="placeholder" src="{{ url_for('static', filename='images/capybara.jpg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
+        </div>
+
+        <div class="island">
+            <div class="row">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
+                <h5>Elianne Boudreau</h5>
+            </div>
+            <p>DUDE WHO THE HELL LEFT THIS HUGE MESS IN THE KITCHEN, I HATE MY COWORKERS</p>
+            <img class="placeholder" src="{{ url_for('static', filename='images/coffee.jpeg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
+        </div>
+
+        <div class="island">
+            <div class="row">
+                <img class="avatar" src="{{ url_for('static', filename='images/pfpIcon.png') }}">
+                <h5>Library of Copenhagen</h5>
+            </div>
+            <p>Looking for a quiet place to unwind? 📚 Our reading lounge is as cozy as ever, with big comfy armchairs, soft natural light from the windows and plenty of books to pick from. Come by, sink into a chair and take a break from the busy week. Everyone is welcome, see you soon!</p>
+            <img class="placeholder" src="{{ url_for('static', filename='images/library.jpg') }}">
+            <div class="postBottom">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likes.png') }}">
+                <img class="postIcon" src="{{ url_for('static', filename='images/likelovehappy.png') }}">
+            </div>
         </div>
     </div>
-
+ <!-- right STUFF!!!!!! -->
     <div class="activityTab">
         <div class="island activityTab">
             <h5>Aaron hurley</h5> <p>and</p> <a href="">2 others</a>
         </div>
     </div>
 </div>
+<script src="{{ url_for('static', filename='js/feed.js') }}"></script>
 {% endblock %}

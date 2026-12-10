@@ -2,20 +2,17 @@
 {% block title %}Login page{% endblock %}
 {% block content %}
 
-<p class="info">please input your infrmation</p>
-<div class="world-map">
-    <img
-      class="map-img"
-      src="{{ url_for('static', filename='images/fbworld.png') }}"
-    />
-  </div>
-<form action="#" method="post">
+<p>hello input ur information lol</p>
+<form action="{{ url_for('signup') }}" method="post">
+    <p>Full Name:</p>
+    <p><input type="text" name="fullname"></p>
+
     <p>Email:</p>
-    <p><input type="text" name="name"></p>
+    <p><input type="text" name="email"></p>
 
     <p>password</p>
-    <p><input type="password" name="p_word" id="pwd"></p>
-    <input class="login-btn" type="submit" value="Login" name="submit">
+    <p><input type="password" name="password" id="pwd"></p>
+    <input type="submit" value="Login" name="submit">
 
 </form>
 {% endblock %}

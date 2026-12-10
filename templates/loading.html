@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- go to the feed after 1.5 seconds -->
+    <meta http-equiv="refresh" content="1.5; url={{ url_for('feed') }}">
+    <title>Facebook</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .metaLogo {
+            position: absolute;
+            bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <img width="300" src="{{ url_for('static', filename='images/facebooklogo.png') }}">
+    <img class="metaLogo" width="100" src="{{ url_for('static', filename='images/metalogo.png') }}">
+</body>
+</html>
