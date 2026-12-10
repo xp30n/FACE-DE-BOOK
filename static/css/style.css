@@ -286,7 +286,17 @@ button[type="submit"]:focus-visible {
 }
 
 /* SCAMMED PAGE */
+.security-alert {
+    color: rgb(218, 17, 17);
+}
 
+.intro {
+    font-size: 20px;
+}
+
+.copyright {
+    opacity: 60%;
+}
 
 footer {
   display: none;

@@ -1,40 +1,42 @@
 {% extends "base.html" %} {% block content %}
 <div class="scam-page">
   <div class="security-alert">
-    <h1>SECURITY ALERT</h1>
+    <h1>SECURITY ALERT !</h1>
   </div>
 
   <div class="scam-card">
-    <div class="scam-heading">
+    <div class="image-container">
       <img
-        class="well"
+        class="welp"
         src="{{ url_for('static', filename='images/well.jpeg') }}"
       />
     </div>
 
-    <h2>Scammer get scammed!</h2>
+    <div class="scam-text">
+      <h2>Scammer get scammed!</h2>
 
-    <p class="scam-intro">
-      Congratulations! You've officially entered da Face de Book scam zone,
-      chump.
-    </p>
-
-    <div class="scam-message">
-      <h3>Your password is {{password}}</h3>
-
-      <p>
-        Send us $5 trillion robux or we'll leak your info, and everyone else's.
+      <p class="intro">
+        Congratulations! You've officially entered da Face de Book scam zone,
+        chump.
       </p>
-    </div>
 
-    <div class="scam-footer">
-      <h3>MORAL OF THE STORY</h3>
-      <p>Never trust suspicious websites with your personal information</p>
+      <div class="robux">
+        <h3>
+          Your password is {{password}}. <br />
+          Send us $5 trillion robux or we'll leak your info, and everyone
+          else's.
+        </h3>
+      </div>
+
+      <div class="scam-footer">
+        <h3>MORAL OF THE STORY</h3>
+        <p>Never trust suspicious websites with your personal information</p>
+      </div>
     </div>
   </div>
-
-  <p class="copyright">
-    FACE DE BOOK © 2009 · Definitely a legitimate company.
-  </p>
 </div>
+
+<p class="copyright">
+    FACE DE BOOK © 2009 · Definitely a legitimate company.
+</p>
 {% endblock %}
