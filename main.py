@@ -74,5 +74,11 @@ def scammed():
     else:
         return render_template("scammed.html",user = session["user"],
         password = session["password"] )
+        
+@app.route ("/feed")
+def feed():
+    # user = session.get("user")
+    # return render_template ("feed.html", user = session["user"])
+    return render_template("feed.html", user = session.get("user"))
     
 app.run(debug = True)
